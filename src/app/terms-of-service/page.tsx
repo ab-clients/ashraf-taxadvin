@@ -182,7 +182,7 @@ export default function TermsOfServicePage() {
         13732 Eden Isle Blvd, Windermere, FL 34786
         <br />
         <a href="mailto:contact@taxadvin.com">contact@taxadvin.com</a> &middot;
-        (888) 866-8994
+        (407) 726-7901
       </p>
     </LegalPage>
   );

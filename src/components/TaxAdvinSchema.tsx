@@ -7,7 +7,7 @@ export default function TaxAdvinSchema() {
       "Comprehensive tax and accounting services for individuals, small businesses and nonprofits across Florida – available locally or online.",
     url: "https://taxadvin.com/",
     logo: "https://taxadvin.com/apple-touch-icon.png",
-    telephone: "+1-888-866-8994",
+    telephone: "+1-407-726-7901",
     email: "contact@taxadvin.com",
     address: {
       "@type": "PostalAddress",

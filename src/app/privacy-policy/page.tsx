@@ -250,7 +250,7 @@ export default function PrivacyPolicyPage() {
       <p>
         To exercise a right, email{" "}
         <a href="mailto:contact@taxadvin.com">contact@taxadvin.com</a> or call
-        (888) 866-8994. We will verify your identity (for example, by matching
+        (407) 726-7901. We will verify your identity (for example, by matching
         your email address) and respond within 45 days. You may use an
         authorized agent, and you may appeal a denial by replying to our
         response. Residents of other states with privacy laws may make the same
@@ -285,7 +285,7 @@ export default function PrivacyPolicyPage() {
         13732 Eden Isle Blvd, Windermere, FL 34786
         <br />
         <a href="mailto:contact@taxadvin.com">contact@taxadvin.com</a> &middot;
-        (888) 866-8994
+        (407) 726-7901
       </p>
       <p>
         See also our <Link href="/terms-of-service">Terms of Service</Link>.

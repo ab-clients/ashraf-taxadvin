@@ -27,7 +27,7 @@ export const Footer = () => {
             </h3>
             <p className="mb-2 flex items-center gap-2">
               <FaPhoneAlt className="text-sky-600 dark:text-sky-400" />
-              (888) 866-8994
+              (407) 726-7901
             </p>
             <p className="mb-2 flex items-center gap-2">
               <FaEnvelope className="text-sky-600 dark:text-sky-400" />
